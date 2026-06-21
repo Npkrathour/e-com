@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- 100% Satisfaction Guarantee Badge -->
+  <!-- Outer circle -->
+  <circle cx="100" cy="100" r="85" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="3"/>
+  <!-- Scalloped edge -->
+  <circle cx="100" cy="100" r="78" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="2" stroke-dasharray="8 4"/>
+  <!-- Inner circle -->
+  <circle cx="100" cy="100" r="68" fill="#EDE9FE"/>
+  <!-- 100% text -->
+  <text x="100" y="82" text-anchor="middle" font-size="28" fill="#7C3AED" font-family="Arial, sans-serif" font-weight="900">100%</text>
+  <!-- Wyze text -->
+  <text x="100" y="102" text-anchor="middle" font-size="14" fill="#8B5CF6" font-family="Arial, sans-serif" font-weight="bold">Wyze</text>
+  <!-- satisfaction text -->
+  <text x="100" y="118" text-anchor="middle" font-size="10" fill="#A78BFA" font-family="Arial, sans-serif" font-weight="600">satisfaction</text>
+  <!-- guarantee text -->
+  <text x="100" y="132" text-anchor="middle" font-size="10" fill="#A78BFA" font-family="Arial, sans-serif" font-weight="600">guarantee</text>
+  <!-- Checkmark -->
+  <path d="M80 145 L95 158 L125 130" stroke="#7C3AED" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

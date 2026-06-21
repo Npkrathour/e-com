@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- Cam Unlimited Plan icon - cloud with camera -->
+  <!-- Cloud shape -->
+  <path d="M50 120 C30 120 20 105 25 90 C20 75 35 60 55 62 C60 42 85 35 105 45 C120 35 150 40 155 60 C175 62 185 80 175 95 C185 110 175 125 155 120 Z" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="2"/>
+  <!-- Camera icon inside cloud -->
+  <rect x="72" y="75" width="56" height="40" rx="6" fill="#7C3AED"/>
+  <circle cx="100" cy="92" r="12" fill="#A78BFA"/>
+  <circle cx="100" cy="92" r="7" fill="#7C3AED"/>
+  <circle cx="100" cy="92" r="4" fill="#C4B5FD"/>
+  <!-- Infinity symbol below -->
+  <path d="M75 140 C75 130 90 130 95 140 C100 150 115 150 115 140" stroke="#7C3AED" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M75 140 C75 150 90 150 95 140 C100 130 115 130 115 140" stroke="#7C3AED" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Text -->
+  <text x="100" y="170" text-anchor="middle" font-size="10" fill="#7C3AED" font-family="Arial, sans-serif" font-weight="bold">UNLIMITED</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- Wyze Sense Motion Sensor - small white rounded square -->
+  <!-- Shadow -->
+  <ellipse cx="102" cy="165" rx="30" ry="5" fill="#E5E7EB" opacity="0.5"/>
+  <!-- Sensor body -->
+  <rect x="60" y="50" width="80" height="100" rx="16" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="2"/>
+  <!-- Inner face -->
+  <rect x="68" y="58" width="64" height="84" rx="12" fill="#FAFAFA"/>
+  <!-- Motion detection lens (Fresnel) -->
+  <circle cx="100" cy="90" r="18" fill="#E5E7EB"/>
+  <circle cx="100" cy="90" r="14" fill="#F3F4F6"/>
+  <circle cx="100" cy="90" r="10" fill="#E5E7EB"/>
+  <circle cx="100" cy="90" r="6" fill="#F3F4F6"/>
+  <circle cx="100" cy="90" r="3" fill="#D1D5DB"/>
+  <!-- Status LED -->
+  <circle cx="100" cy="118" r="3" fill="#10B981"/>
+  <!-- Motion wave indicators -->
+  <path d="M65 75 Q58 90 65 105" stroke="#D1D5DB" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M55 70 Q46 90 55 110" stroke="#E5E7EB" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M135 75 Q142 90 135 105" stroke="#D1D5DB" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M145 70 Q154 90 145 110" stroke="#E5E7EB" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Wyze text -->
+  <text x="100" y="72" text-anchor="middle" font-size="6" fill="#9CA3AF" font-family="Arial, sans-serif" font-weight="bold">WYZE</text>
+</svg>
